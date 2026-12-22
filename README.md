@@ -58,10 +58,6 @@ sigma_p, sigma_o = outs[6], outs[7]
 alpha_p, alpha_o = outs[8], outs[9]
 ```
 
-## Citation
-
-Meng X, Qian F, Fang X, Cui T, Li C, Wang Q. *BMC Bioinformatics* (under review).
-
 ## Contact
 
 Xiangyang Meng — mengxiangyang0225@gmail.com
